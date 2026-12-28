@@ -1,6 +1,7 @@
-<<<<<<< HEAD
 # apache-website
-This project is created for learning and practising GitHub Actions and DevOps automation.
+
+### This project is created for learning and practising GitHub Actions and DevOps automation.
+
 =======
 # Apache Website
 
@@ -18,7 +19,7 @@ A simple static website project using HTML, CSS and JavaScript. This project is 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/akshu20791/apachewebsite.git
+   git clone https://github.com/sourabhajoshi/apache-website.git
    ```
 
 2. Navigate to the project:
